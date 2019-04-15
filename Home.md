@@ -6,6 +6,7 @@ Tamil All Character Encoding (TACE) Keyboard
 You can download the Fonts "TAC-Barathi.ttf" for your system. It available [Here](https://github.com/ThaniThamizhAkarathiKalanjiyam/tam_ilakiyam/tree/master/Collections/Fonts)
 
 2. Set the notepad Font to TAC-Barathi.ttf
+![](https://raw.githubusercontent.com/ThaniThamizhAkarathiKalanjiyam/IsaiyiniKeyboard/master/img/Kayboar1.JPG)
 
 
 
